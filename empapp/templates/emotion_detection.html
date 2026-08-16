@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Detection</title>
+</head>
+<body>
+    <h1>Emotion Detection</h1>
+    <div id="videoContainer"></div>
+
+    <script>
+        const videoContainer = document.getElementById('videoContainer');
+        const socket = new WebSocket('ws://' + window.location.host + '/ws/emotion_detection/');
+
+        let detectionStarted = false;
+
+        socket.onmessage = function(event) {
+            if (!detectionStarted) {
+                detectionStarted = true;
+
+                // Stop detection after 60 seconds
+                setTimeout(() => {
+                    socket.close();
+                    console.log('Emotion detection stopped after 60 seconds.');
+                }, 60000); // 60000 ms = 60 seconds
+            }
+
+            // Display the received image
+            const arrayBuffer = event.data;
+            const bytes = new Uint8Array(arrayBuffer);
+            const binary = bytes.reduce((data, byte) => data + String.fromCharCode(byte), '');
+            const base64String = btoa(binary);
+
+            const image = document.createElement('img');
+            image.src = 'data:image/jpeg;base64,' + base64String;
+
+            videoContainer.innerHTML = '';
+            videoContainer.appendChild(image);
+        };
+    </script>
+</body>
+</html>

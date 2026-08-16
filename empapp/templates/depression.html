@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	{% load static %}
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Employee</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="/static/assets/img/favicon.png" rel="icon">
+  <link href="/static/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Montserrat:300,400,500,700" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="/static/assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+  <link href="/static/assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="/static/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/static/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="/static/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="/static/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="/static/assets/css/style.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: BizPage - v5.11.0
+  * Template URL: https://bootstrapmade.com/bizpage-bootstrap-business-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+<style>
+
+   /* Apply styles to the entire form */
+form {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* Style the labels for the questions */
+label {
+  font-weight: bold;
+}
+
+/* Style the radio buttons and their labels */
+input[type="radio"] {
+  margin-right: 10px;
+}
+
+/* Add some space between the questions */
+tr:not(:last-child) td {
+  padding-bottom: 10px;
+}
+
+/* Style the submit button */
+input[type="submit"] {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  /* Center the submit button */
+  display: block;
+  margin: 0 auto;
+}
+
+
+
+input[type="submit"]:hover {
+  background-color: #0c6311;
+}
+
+/* Style the table borders */
+table {
+  border-collapse: collapse;
+  border: 1px solid #ccc;
+}
+
+td {
+  padding: 10px;
+  
+}
+
+</style>
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top d-flex align-items-center ">
+    <div class="container-fluid">
+
+      <div class="row justify-content-center align-items-center">
+        <div class="col-xl-11 d-flex align-items-center justify-content-between">
+          <h1 class="logo"><a href="index.html">MPLOE</a></h1>
+          <!-- Uncomment below if you prefer to use an image logo -->
+          <!-- <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+
+          <nav id="navbar" class="navbar">
+            <ul>
+              <li><a class="nav-link active" href="/emphome/">Home</a></li>
+              
+             
+              <li><a class="nav-link  " href="/attrition/">Attrition</a></li>
+              <li><a class="nav-link  " href="/depression/">Mental Health</a></li>
+              <li><a class="nav-link  " href="/vwork/">Work</a></li>
+                <li><a class="nav-link  " href="/veanalysis/">Result</a></li>
+			  <li><a class="nav-link  " href="/logout/">Sign Out</a></li>
+           
+          
+            </ul>
+            <i class="bi bi-list mobile-nav-toggle"></i>
+          </nav><!-- .navbar -->
+        </div>
+      </div>
+
+    </div>
+  </header><!-- End Header -->
+
+<main id="main">
+
+  <!-- ======= Breadcrumbs ======= -->
+  <section id="breadcrumbs" class="breadcrumbs">
+    <div class="container">
+
+      <ol>
+        <li><a href="/emphome/">Home</a></li>
+      </ol>
+      <h2>Depression analysis questionnaire</h2>
+
+    </div>
+  </section><!-- End Breadcrumbs -->
+
+  <!-- ======= Blog Section ======= -->
+  <section id="blog" class="blog">
+    <div class="container" data-aos="fade-up">
+
+      <div class="row">
+
+        <div class="col-lg-8 entries">
+
+          <article class="entry">
+
+     <!-- Main Input For Receiving Query to our ML -->
+     <form action="/dpract/">
+
+      <table><tr><td>
+        <label>
+           Q1:
+        </label></td>
+       <td> <input type="radio" name="Q1" value="0" required>&nbsp;I do not feel sad</td></tr>
+        <tr><td></td><td><input type="radio" name="Q1" value="1">&nbsp;I feel sad</td></tr>
+        <tr><td></td><td><input type="radio" name="Q1" value="2">&nbsp;Iam sad all the time and I can't snap out of it</td></tr>
+         <tr><td></td><td><input type="radio" name="Q1" value="3">&nbsp;Iam so sad and unhappy that I can't stand it</td></tr>
+         <tr><td>
+        <label>
+            Q2:
+         </label></td>
+         <td><input type="radio" name="Q2" value="0" required>&nbsp;Iam not particularly discouraged about the future</td></tr>
+         <tr><td></td><td><input type="radio" name="Q2" value="1">&nbsp;I feel discourged about the future</td></tr>
+         <tr><td></td><td><input type="radio" name="Q2" value="2">&nbsp;I feel I have nothing to look forward to</td></tr>
+         <tr><td></td><td><input type="radio" name="Q2" value="3">&nbsp;I feel the future is hopeless and that things cannot improve.</td></tr>
+         <tr><td>
+         <label>
+            Q3:
+         </label></td>
+         <td><input type="radio" name="Q3" value="0" required>&nbsp;I do not feel like a failure.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q3" value="1">&nbsp;I feel I have failed more than the average person</td></tr>
+         <tr><td></td><td><input type="radio" name="Q3" value="2">&nbsp;As I look back on my life, all I can see is a lot of failures.</td></tr> 
+         <tr><td></td><td><input type="radio" name="Q3" value="3">&nbsp;I feel I am a complete failure as a person. </td></tr>
+         <tr><td>
+         <label>
+            Q4:
+         </label></td>
+         <td><input type="radio" name="Q4" value="0" required>&nbsp;I get as much satisfaction out of things as I used to. </td></tr> 
+         <tr><td></td><td> <input type="radio" name="Q4" value="1">&nbsp;I don't enjoy things the way I used to</td></tr>
+         <tr><td></td><td><input type="radio" name="Q4" value="2">&nbsp;I don't get real satisfaction out of anything anymore</td></tr>
+         <tr><td></td><td><input type="radio" name="Q4" value="3">&nbsp;I am dissatisfied or bored with everything. </td></tr>
+         <tr><td>
+         <label>
+            Q5:
+         </label></td>
+         <td><input type="radio" name="Q5" value="0" required>&nbsp;I don't feel particularly guilty</td></tr>
+         <tr><td></td><td><input type="radio" name="Q5" value="1">&nbsp;I feel guilty a good part of the time</td></tr>
+         <tr><td></td><td><input type="radio" name="Q5" value="2">&nbsp;I feel quite guilty most of the time.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q5" value="3">&nbsp;I feel guilty all of the time. </td></tr>
+         <tr><td>
+         <label>
+            Q6:
+         </label></td>
+         <td><input type="radio" name="Q6" value="0" required>&nbsp;I don't feel I am being punished. </td></tr>
+         <tr><td></td><td><input type="radio" name="Q6" value="1">&nbsp;I feel I may be punished.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q6" value="2">&nbsp;I expect to be punished.</td></tr> 
+         <tr><td></td><td><input type="radio" name="Q6" value="3">&nbsp;I feel I am being punished. </td></tr>
+         <tr><td>
+         <label>
+            Q7:
+         </label></td>
+         <td><input type="radio" name="Q7" value="0" required>&nbsp;I don't feel disappointed in myself. </td></tr>
+         <tr><td></td><td><input type="radio" name="Q7" value="1">&nbsp;I am disappointed in myself.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q7" value="2">&nbsp;I am disgusted with myself.</td>
+         <tr><td></td><td><input type="radio" name="Q7" value="3">&nbsp;I hate myself.</td></tr>
+         <tr><td>
+         <label>
+            Q8:
+         </label></td>
+         <td><input type="radio" name="Q8" value="0" required>&nbsp;I don't feel I am any worse than anybody else.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q8" value="1">&nbsp;I am critical of myself for my weaknesses or mistakes.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q8" value="2">&nbsp;I blame myself all the time for my faults.</td></tr> 
+         <tr><td></td><td><input type="radio" name="Q8" value="3">&nbsp;I blame myself for everything bad that happens.</td></tr>
+         <tr><td>
+         <label>
+            Q9:
+         </label></td>
+         <td><input type="radio" name="Q9" value="0" required>&nbsp;I don't have any thoughts of killing myself. </td></tr>
+         <tr><td></td><td><input type="radio" name="Q9" value="1">&nbsp;I have thoughts of killing myself, but I would not carry them out.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q9" value="2">&nbsp;I would like to kill myself.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q9" value="3">&nbsp;I would kill myself if I had the chance</td></tr>
+         <tr><td>
+         <label>
+            Q10:
+         </label></td>
+         <td><input type="radio" name="Q10" value="0" required>&nbsp;I don't cry any more than usual. </td></tr>
+         <tr><td></td><td><input type="radio" name="Q10" value="1">&nbsp;I cry more now than I used to</td></tr>
+         <tr><td></td><td> <input type="radio" name="Q10" value="2">&nbsp;I cry all the time now. </td></tr>
+         <tr><td></td><td> <input type="radio" name="Q10" value="3">&nbsp;I used to be able to cry, but now I can't cry even though I want to.</td></tr>
+         <tr><td>
+         <label>
+            Q11:
+         </label></td>
+         <td><input type="radio" name="Q11" value="0" required>&nbsp;I am no more irritated by things than I ever was.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q11" value="1">&nbsp;I am slightly more irritated now than usual.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q11" value="2">&nbsp;I am quite annoyed or irritated a good deal of the time.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q11" value="3">&nbsp;I feel irritated all the time.</td></tr>
+         <tr><td>
+         <label>
+            Q12:
+         </label></td>
+        <td><input type="radio" name="Q12" value="0" required>&nbsp;I have not lost interest in other people.</td></tr>
+        <tr><td></td><td><input type="radio" name="Q12" value="1">&nbsp;I am less interested in other people than I used to be.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q12" value="2">&nbsp;I have lost most of my interest in other people.</td></tr>
+        <tr><td></td><td><input type="radio" name="Q12" value="3">&nbsp;I have lost all of my interest in other people.</td></tr>
+        <tr><td>
+        <label>
+            Q13:
+         </label></td>
+         <td><input type="radio" name="Q13" value="0" required> I make decisions about as well as I ever could.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q13" value="1"> I put off making decisions more than I used to.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q13" value="2"> I have greater difficulty in making decisions more than I used to.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q13" value="3"> I can't make decisions at all anymore.</td></tr>
+         <tr><td>
+        <label>
+            Q14:
+         </label></td>
+        <td><input type="radio" name="Q14" value="0" required> I don't feel that I look any worse than I used to.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q14" value="1"> I am worried that I am looking old or unattractive.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q14" value="2"> I feel there are permanent changes in my appearance that make me look
+         unattractive</td></tr>
+         <tr><td></td><td><input type="radio" name="Q14" value="3"> I believe that I look ugly.</td></tr>
+         <tr><td>
+         <label>
+            Q15:
+         </label></td>
+        <td><input type="radio" name="Q15" value="0" required> I can work about as well as before.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q15" value="1"> It takes an extra effort to get started at doing something.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q15" value="2"> I have to push myself very hard to do anything.</td></tr>
+        <tr><td></td><td><input type="radio" name="Q15" value="3"> I can't do any work at all.</td></tr>
+        <tr><td>
+        <label>
+            Q16:
+         </label></td>
+        <td><input type="radio" name="Q16" value="0" required> I can sleep as well as usual.</td></tr>
+         <tr><td></td><td> <input type="radio" name="Q16" value="1"> I don't sleep as well as I used to.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q16" value="2"> I wake up 1-2 hours earlier than usual and find it hard to get back to sleep.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q16" value="3"> I wake up several hours earlier than I used to and cannot get back to sleep.</td></tr>
+         <tr><td>
+        <label>
+            Q17:
+         </label></td>
+        <td><input type="radio" name="Q17" value="0" required> I don't get more tired than usual.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q17" value="1"> I get tired more easily than I used to.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q17" value="2"> I get tired from doing almost anything.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q17" value="3"> I am too tired to do anything.</td></tr>
+         <tr><td>
+        <label>
+            Q18:
+         </label></td>
+        <td><input type="radio" name="Q18" value="0" required> My appetite is no worse than usual.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q18" value="1"> My appetite is not as good as it used to be.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q18" value="2"> My appetite is much worse now.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q18" value="3"> I have no appetite at all anymore.</td></tr>
+         <tr><td>
+        <label>
+            Q19:
+         </label></td>
+        <td><input type="radio" name="Q19" value="0" required> I haven't lost much weight, if any, lately.</td></tr>
+        <tr><td></td><td><input type="radio" name="Q19" value="1"> I have lost more than five pounds.</td></tr>
+        <tr><td></td><td><input type="radio" name="Q19" value="2"> I have lost more than ten pounds.</td></tr>
+        <tr><td></td><td><input type="radio" name="Q19" value="3"> I have lost more than fifteen pounds.</td></tr>
+        <tr><td>
+        <label>
+            Q20:
+         </label></td>
+        <td><input type="radio" name="Q20" value="0" required> I am no more worried about my health than usual.</td></tr>
+        <tr><td></td><td><input type="radio" name="Q20" value="1"> I am worried about physical problems like aches, pains, upset stomach, or
+         constipation.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q20" value="2" required> I am very worried about physical problems and it's hard to think of much else.</td></tr>
+         <tr><td></td><td><input type="radio" name="Q20" value="3"> I am so worried about my physical problems that I cannot think of anything else.</td></tr>
+         <tr><td>
+         <label>
+            Q21:
+         </label></td>
+        <td><input type="radio" name="Q21" value="0" required> I have not noticed any recent change in my interest in sex.</td></tr>
+        <tr><td></td><td><input type="radio" name="Q21" value="1"> I am less interested in sex than I used to be.</td></tr>
+        <tr><td></td><td><input type="radio" name="Q21" value="2"> I have almost no interest in sex.</td></tr>
+        <tr><td></td><td><input type="radio" name="Q21" value="3"> I have lost interest in sex completely.</td></tr> 
+        <tr><td></td><td><input type="submit" value="submit"/></td></tr>
+      </table>  
+    </form>
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+      
+</article><!-- End blog entry -->
+
+
+
+<br/><br/><br/><br/><br/><br/><br/>
+
+ </div><!-- End blog entries list -->
+
+
+
+</div>
+
+</div>
+</section><!-- End Blog Section -->
+
+</main><!-- End #main -->
+
+<!-- ======= Footer ======= -->
+<footer id="footer">
+
+
+<div class="container">
+<div class="copyright">
+&copy; Copyright <strong>BizPage</strong>. All Rights Reserved
+</div>
+<div class="credits">
+<!--
+All the links in the footer should remain intact.
+You can delete the links only if you purchased the pro version.
+Licensing information: https://bootstrapmade.com/license/
+Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/buy/?theme=BizPage
+-->
+Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+</div>
+</div>
+</footer><!-- End Footer -->
+
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<!-- Uncomment below i you want to use a preloader -->
+<!-- <div id="preloader"></div> -->
+
+<!-- Vendor JS Files -->
+<script src="/static/assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="/static/assets/vendor/aos/aos.js"></script>
+<script src="/static/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/static/assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="/static/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="/static/assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="/static/assets/vendor/waypoints/noframework.waypoints.js"></script>
+<script src="/static/assets/vendor/php-email-form/validate.js"></script>
+
+<!-- Template Main JS File -->
+<script src="/static/assets/js/main.js"></script>
+
+</body>
+
+</html>
+
+<!-- 
+
+<h1>{{ prediction_text }}</h1>
+
+</div> -->
+

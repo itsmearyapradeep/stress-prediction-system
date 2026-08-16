@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% load static %}
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <title>Employee</title>
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+
+    <!-- Favicons -->
+    <link href="/static/assets/img/favicon.png" rel="icon">
+    <link href="/static/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Montserrat:300,400,500,700"
+        rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="/static/assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+    <link href="/static/assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="/static/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/static/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="/static/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="/static/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Template Main CSS File -->
+    <link href="/static/assets/css/style.css" rel="stylesheet">
+
+    <!-- =======================================================
+  * Template Name: BizPage - v5.11.0
+  * Template URL: https://bootstrapmade.com/bizpage-bootstrap-business-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+<style>
+    /* Add your custom CSS styles here */
+
+/* Add your custom CSS styles here */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #ccc;
+}
+
+table th {
+  background-color: rgb(24, 20, 19);
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+table td {
+  padding: 10px;
+  border-top: 1px solid #ccc;
+}
+
+table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+table tr:hover {
+  background-color: #f1f0f0;
+}
+
+table a {
+  display: inline-block;
+  color: orangered;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+  transition: background-color 0.3s ease;
+}
+
+table a:hover {
+  background-color: #554d4b;
+}
+
+</style>
+</head>
+
+<body>
+
+    <!-- ======= Header ======= -->
+    <header id="header" class="fixed-top d-flex align-items-center ">
+        <div class="container-fluid">
+
+            <div class="row justify-content-center align-items-center">
+                <div class="col-xl-11 d-flex align-items-center justify-content-between">
+                    <h1 class="logo"><a href="index.html">MPLOE</a></h1>
+                    <!-- Uncomment below if you prefer to use an image logo -->
+                    <!-- <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+
+                    <nav id="navbar" class="navbar">
+                        <ul>
+                            <li><a class="nav-link active" href="/adminhome/">Home</a></li>
+              
+             
+              <li><a class="nav-link  " href="/department/">Department</a></li>
+              <li><a class="nav-link  " href="/work/">Work</a></li>
+             
+
+           
+			  <li><a class="nav-link  " href="/logout/">Sign Out</a></li>
+
+
+                        </ul>
+                        <i class="bi bi-list mobile-nav-toggle"></i>
+                    </nav><!-- .navbar -->
+                </div>
+            </div>
+
+        </div>
+    </header><!-- End Header -->
+
+    <main id="main">
+
+        <!-- ======= Breadcrumbs ======= -->
+        <section id="breadcrumbs" class="breadcrumbs">
+            <div class="container">
+
+                <ol>
+                    <li><a href="/loginv/">Home</a></li>
+                </ol>
+                <h2>Department</h2>
+
+            </div>
+        </section><!-- End Breadcrumbs -->
+
+        <!-- ======= Blog Section ======= -->
+        <section id="blog" class="blog">
+            <div class="container" data-aos="fade-up">
+                <div class="col-lg-12 ">
+                    <div class="row">
+                        <form action="/empaction/">
+
+
+                            <div class="col-lg-12 entries">
+                                <table style="width:100%">
+
+                                    <tr>
+                                        <td>
+                                            <article class="entry">
+
+                                                <input name="ec" required placeholder="Emp Code" class="form-control"
+                                                    type="text" tabindex="1" required><br />
+
+
+                                                <input name="en" required placeholder="Emp Name" class="form-control"
+                                                    type="text" tabindex="1" pattern="[a-z A-Z]+" required><br />
+
+
+                                                <input name="ea" required placeholder="Emp Address" class="form-control"
+                                                    type="text" tabindex="1" required><br />
+
+
+                                                <input name="ed" required placeholder="Emp District"
+                                                    class="form-control" type="text" tabindex="1" pattern="[a-z A-Z]+"
+                                                    required><br />
+
+
+                                                <input name="pn" required placeholder="Emp Pincode" class="form-control"
+                                                    type="text" tabindex="1" pattern="[0-9]{6}" maxlength="6" required><br />
+
+
+                                                <input name="ph" required placeholder="Emp Phone No"
+                                                    class="form-control" type="text" tabindex="1" pattern="[0-9]{10}" maxlength="10"
+                                                    required><br />
+
+
+                                                <input name="em" required placeholder="Emp Email id"
+                                                    class="form-control" type="email" tabindex="1" required><br />
+
+                                            </article>
+                                        </td>
+                                        <td>
+                                            <article class="entry">
+                                                Gender&nbsp;<br>
+                                                <input name="g" type="radio" required value="Male" required>&nbsp;Male&nbsp;&nbsp;&nbsp;<input
+                                                    name="g" type="radio" required value="Female" required>&nbsp;Female&nbsp;&nbsp;
+                                                <input name="g" type="radio" required value="Others"  required>&nbsp;Others<br /><br />
+
+                                                   
+
+                                              <select name="qu" class="form-control" required>
+    <option value="" disabled selected>Select Education</option>
+    <option value="1">10th</option>
+    <option value="2">12th</option>
+    <option value="3">Graduation</option>
+    <option value="4">Post Graduation</option>
+    <option value="5">Doctorate</option>
+</select>
+
+                                                <input name="ds" required placeholder="Emp Designation"
+                                                    class="form-control" type="text" tabindex="1" required><br />
+
+
+                                                <input name="dn" required placeholder="Emp Department"
+                                                    class="form-control" type="text" tabindex="1" value="{{dn}}"
+                                                    readonly required><br />
+
+                                                Date of Birth<br />
+                                                <input name="dob" required placeholder="Emp DOB" class="form-control"
+                                                    type="date" tabindex="1" required><br />
+
+                                                Date Of Joining<br />
+                                                <input name="doj" required placeholder="Emp Date Of Joining"
+                                                    class="form-control" type="date" tabindex="1" required><br />
+                                                <input type="submit" value="ADD" style="width:100%">
+
+
+                                            </article>
+                                        </td>
+                                    </tr>
+                                </table>
+                                <!-- End blog entry -->
+
+
+
+                            </div>
+
+
+
+                        </form>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12 ">
+
+                        <article class="entry">
+
+                            <table border="1" style="width:100%">
+                                <tr style="background-color:orangered;color:white">
+                                    <th> Code</th>
+                                    <th> Name</th>
+                                    <th> Address</th>
+
+                                    <th> Contacts</th>
+
+                                    <th> Gender</th>
+                                    <th> Qualification</th>
+
+                                    <th> Department & Designation</th>
+                                    <th> DOB</th>
+                                    <th> DOJ</th>
+
+                                </tr>
+                                {% for i in list %}
+                                <tr>
+                                    <td>{{i.empcode}}</td>
+                                    <td>{{i.empname}}</td>
+                                    <td>{{i.adr}}<br />
+                                        {{i.dist}}<br />
+                                        {{i.pincode}}</td>
+                                    <td>{{i.phno}}<br />
+                                        {{i.email}}</td>
+                                    <td>{{i.gender}}</td>
+                                    <td>{{i.qua}}</td>
+
+                                    <td>{{i.dname}} <br />
+                                        {{i.desig}}</td>
+                                    <td>{{i.dob}}</td>
+                                    <td>{{i.doj}}</td>
+
+                                    <td><a href="/vanalysis?id={{i.empcode}}">Survey Analsysis </a></td>
+                                    <td><a href="/emotionaview?id={{i.empcode}}">Emotion Analysis</a></td>
+
+                                </tr>
+                                {% endfor %}
+                            </table>
+
+
+
+                        </article><!-- End blog entry -->
+
+
+
+                        <br /><br /><br /><br /><br /><br /><br />
+
+                    </div><!-- End blog entries list -->
+
+                </div>
+
+            </div>
+        </section><!-- End Blog Section -->
+
+    </main><!-- End #main -->
+
+    <!-- ======= Footer ======= -->
+    <footer id="footer">
+
+
+        <div class="container">
+            <div class="copyright">
+                &copy; Copyright <strong>BizPage</strong>. All Rights Reserved
+            </div>
+            <div class="credits">
+                <!--
+      All the links in the footer should remain intact.
+      You can delete the links only if you purchased the pro version.
+      Licensing information: https://bootstrapmade.com/license/
+      Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/buy/?theme=BizPage
+    -->
+                Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+            </div>
+        </div>
+    </footer><!-- End Footer -->
+
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+    <!-- Uncomment below i you want to use a preloader -->
+    <!-- <div id="preloader"></div> -->
+
+    <!-- Vendor JS Files -->
+    <script src="/static/assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="/static/assets/vendor/aos/aos.js"></script>
+    <script src="/static/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="/static/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="/static/assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="/static/assets/vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="/static/assets/vendor/php-email-form/validate.js"></script>
+
+    <!-- Template Main JS File -->
+    <script src="/static/assets/js/main.js"></script>
+
+</body>
+
+</html>

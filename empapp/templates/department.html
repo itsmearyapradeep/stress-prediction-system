@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	{% load static %}
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Employee</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="/static/assets/img/favicon.png" rel="icon">
+  <link href="/static/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Montserrat:300,400,500,700" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="/static/assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+  <link href="/static/assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="/static/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/static/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="/static/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="/static/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="/static/assets/css/style.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: BizPage - v5.11.0
+  * Template URL: https://bootstrapmade.com/bizpage-bootstrap-business-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+  <style>
+    /* Add your custom CSS styles here */
+
+/* Add your custom CSS styles here */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th {
+  background-color: rgb(215, 58, 58);
+  color: rgb(21, 2, 2);
+  padding: 10px;
+  text-align: left;
+}
+
+table td {
+  background-color: rgb(177, 29, 31);
+  color: rgb(27, 18, 18);
+  padding: 10px;
+  
+}
+
+table tr:nth-child(even) {
+  background-color: #f0efef;
+}
+
+table tr:hover {
+  background-color: #b0b2b6;
+}
+
+table a {
+  display: inline-block;
+  color: orangered;
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+  transition: background-color 0.3s ease;
+}
+
+table a:hover {
+  background-color: #181313;
+}
+
+ 
+
+  
+  form {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .form-control {
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+  }
+
+  input[type="submit"] {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+  }
+
+  input[type="submit"]:hover {
+    background-color: #45a049;
+  }
+
+
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top d-flex align-items-center ">
+    <div class="container-fluid">
+
+      <div class="row justify-content-center align-items-center">
+        <div class="col-xl-11 d-flex align-items-center justify-content-between">
+          <h1 class="logo"><a href="index.html">MPLOE</a></h1>
+          <!-- Uncomment below if you prefer to use an image logo -->
+          <!-- <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+
+          <nav id="navbar" class="navbar">
+            <ul>
+              <li><a class="nav-link active" href="/adminhome/">Home</a></li>
+              
+             
+              <li><a class="nav-link  " href="/department/">Department</a></li>
+              <li><a class="nav-link  " href="/work/">Work</a></li>
+             
+
+           
+			  <li><a class="nav-link  " href="/logout/">Sign Out</a></li>
+           
+          
+            </ul>
+            <i class="bi bi-list mobile-nav-toggle"></i>
+          </nav><!-- .navbar -->
+        </div>
+      </div>
+
+    </div>
+  </header><!-- End Header -->
+
+<main id="main">
+
+  <!-- ======= Breadcrumbs ======= -->
+  <section id="breadcrumbs" class="breadcrumbs">
+    <div class="container">
+
+      <ol>
+        <li><a href="/loginv/">Home</a></li>
+      </ol>
+      <h2>Department</h2>
+
+    </div>
+  </section><!-- End Breadcrumbs -->
+
+  <!-- ======= Blog Section ======= -->
+  <section id="blog" class="blog">
+    <div class="container" data-aos="fade-up">
+
+      <div class="row">
+
+        <div class="col-lg-6 entries">
+
+          <article class="entry">
+
+           
+            <form action="/deptaction/">
+             
+                  <input name="cname" required class="form-control"  placeholder="Department Name" type="text" tabindex="1" required>
+                <br/>
+         
+                <input type="submit" value="ADD" style="width:100%">	
+             
+             
+    
+            </form>
+            
+      
+
+          </article><!-- End blog entry -->
+
+
+
+       <br/><br/><br/><br/><br/><br/><br/>
+
+        </div><!-- End blog entries list -->
+
+        <div class="col-lg-6 ">
+
+          <article class="entry">
+
+            <table class="table">
+              <tr>
+                <th>Department Name</th>
+         
+              </tr>
+              {% for i in list %}
+              <tr>
+                <td>{{i.dname}}</td>
+                <td><a href="/deldept?id={{i.dname}}">Delete </a></td>
+                <td><a href="/employee?id={{i.dname}}" >Employee </a></td>
+                <!-- <td><a href="/display?id={{i.dname}}">Analysis % </a></td> -->
+              </tr>
+              {% endfor %}
+            </table>
+            
+      
+
+          </article><!-- End blog entry -->
+
+
+
+       <br/><br/><br/><br/><br/><br/><br/>
+
+        </div><!-- End blog entries list -->
+
+      </div>
+
+    </div>
+  </section><!-- End Blog Section -->
+
+</main><!-- End #main -->
+
+<!-- ======= Footer ======= -->
+<footer id="footer">
+ 
+
+  <div class="container">
+    <div class="copyright">
+      &copy; Copyright <strong>BizPage</strong>. All Rights Reserved
+    </div>
+    <div class="credits">
+      <!--
+      All the links in the footer should remain intact.
+      You can delete the links only if you purchased the pro version.
+      Licensing information: https://bootstrapmade.com/license/
+      Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/buy/?theme=BizPage
+    -->
+      Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+    </div>
+  </div>
+</footer><!-- End Footer -->
+
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<!-- Uncomment below i you want to use a preloader -->
+<!-- <div id="preloader"></div> -->
+
+<!-- Vendor JS Files -->
+<script src="/static/assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="/static/assets/vendor/aos/aos.js"></script>
+<script src="/static/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/static/assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="/static/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="/static/assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="/static/assets/vendor/waypoints/noframework.waypoints.js"></script>
+<script src="/static/assets/vendor/php-email-form/validate.js"></script>
+
+<!-- Template Main JS File -->
+<script src="/static/assets/js/main.js"></script>
+
+</body>
+
+</html>
+    

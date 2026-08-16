@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Django
+db.sqlite3
+*.log
+staticfiles/
+
+# User uploaded/generated files
+media/
+uploads/
+
+# Environment variables / secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database dumps
+empattrition.sql
+empattrition (1).sql
+# Compressed static backup
+empapp/static.zip
+
+# Large archive
+empapp/static.zip
+
+# Source map files
+*.map

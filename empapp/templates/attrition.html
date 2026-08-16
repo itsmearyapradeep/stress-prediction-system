@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	{% load static %}
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Employee</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="/static/assets/img/favicon.png" rel="icon">
+  <link href="/static/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Montserrat:300,400,500,700" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="/static/assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+  <link href="/static/assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="/static/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/static/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="/static/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="/static/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="/static/assets/css/style.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: BizPage - v5.11.0
+  * Template URL: https://bootstrapmade.com/bizpage-bootstrap-business-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+  <style>
+    form {
+     max-width: 600px;
+     margin: 0 auto;
+     padding: 20px;
+     font-family: Arial, sans-serif;
+     background-color: #f7f7f7;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+   }
+   
+   .form-control {
+     display: block;
+     width: 100%;
+     padding: 10px;
+     font-size: 16px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     box-sizing: border-box;
+     margin-bottom: 10px;
+   }
+   
+   label {
+     font-weight: bold;
+   }
+   
+   input[type="radio"],
+   input[type="checkbox"] {
+     margin-right: 5px;
+     vertical-align: middle;
+   }
+   
+   button[type="submit"] {
+     display: block;
+     width: 100%;
+     padding: 10px 20px;
+     font-size: 16px;
+     background-color: #4CAF50;
+     color: white;
+     border: none;
+     border-radius: 4px;
+     cursor: pointer;
+   }
+   
+   button[type="submit"]:hover {
+     background-color: #0c6311;
+   }
+   
+   select {
+     width: 100%;
+     padding: 10px;
+     font-size: 16px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     box-sizing: border-box;
+     margin-bottom: 10px;
+   }
+   
+   option[disabled] {
+     color: #999;
+   }
+   
+   option[selected] {
+     font-weight: bold;
+   }
+
+
+</style>
+
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top d-flex align-items-center ">
+    <div class="container-fluid">
+
+      <div class="row justify-content-center align-items-center">
+        <div class="col-xl-11 d-flex align-items-center justify-content-between">
+          <h1 class="logo"><a href="index.html">MPLOE</a></h1>
+          <!-- Uncomment below if you prefer to use an image logo -->
+          <!-- <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+
+          <nav id="navbar" class="navbar">
+            <ul>
+              <li><a class="nav-link active" href="/emphome/">Home</a></li>
+              
+             
+              <li><a class="nav-link  " href="/attrition/">Attrition</a></li>
+              <li><a class="nav-link  " href="/depression/">Mental Health</a></li>
+              <li><a class="nav-link  " href="/vwork/">Work</a></li>
+                <li><a class="nav-link  " href="/veanalysis/">Result</a></li>
+			  <li><a class="nav-link  " href="/logout/">Sign Out</a></li>
+           
+          
+            </ul>
+            <i class="bi bi-list mobile-nav-toggle"></i>
+          </nav><!-- .navbar -->
+        </div>
+      </div>
+
+    </div>
+  </header><!-- End Header -->
+
+<main id="main">
+
+  <!-- ======= Breadcrumbs ======= -->
+  <section id="breadcrumbs" class="breadcrumbs">
+    <div class="container">
+
+      <ol>
+        <li><a href="/emphome/">Home</a></li>
+      </ol>
+      <h2>Attrition Survey</h2>
+
+    </div>
+  </section><!-- End Breadcrumbs -->
+
+  <!-- ======= Blog Section ======= -->
+  <section id="blog" class="blog">
+    <div class="container" data-aos="fade-up">
+
+      <div class="row">
+
+        <div class="col-lg-8 entries">
+
+          <article class="entry">
+
+           
+           <!-- Main Input For Receiving Query to our ML -->
+   <form action="/predict/" method="GET" autocomplete="on">
+
+   <strong>Age</strong> : 
+<input type="number" name="Age" class="form-control" placeholder="18-80" required min="18" max="80" value="{{ age }}"readonly><br>
+    <strong>BusinessTravel</strong> : 
+    <input type="radio" name="BusinessTravel" id="Rarely" value="Rarely">&nbsp;Rarely&nbsp;&nbsp;
+    <input type="radio" name="BusinessTravel" id="Frequently" value="Frequently">&nbsp;Frequently&nbsp;&nbsp;
+    <input type="radio" name="BusinessTravel" id="No Travel" value="No Travel">&nbsp;No Travel<br><br>
+
+    <strong>Daily Rate</strong> : 
+    <input type="number" class="form-control" name="Daily Rate" placeholder="100-1600" required min="100" max="1600"><br>
+
+    <strong>Department</strong> :
+    <input type="radio" name="Department" id="Research & Development" value="Research & Development">&nbsp;Research & Development&nbsp;&nbsp;
+    <input type="radio" name="Department" id="Human Resources" value="Human Resources">&nbsp;Human Resources&nbsp;&nbsp;
+    <input type="radio" name="Department" id="Sales" value="Sales">&nbsp;Sales<br><br>
+
+    <strong>Distance From Home (in km)</strong> : 
+    <input type="number" class="form-control" name="Distance From Home" placeholder="1-29" required min="1" max="29"><br>
+
+    <!-- Hidden Education Value -->
+    <input type="hidden" name="Education" value="{{ education_text }}">
+
+    <!-- Fixed Education Field -->
+    <strong>Education Field:</strong>
+    <input type="text" name="education_field" value="Technical Degree" readonly><br><br>
+
+    <strong>Environment Satisfaction</strong> : 
+    <input type="number" class="form-control" name="Environment Satisfaction" placeholder="1-Low, 2-Medium, 3-High, 4-Very High" required min="1" max="4"><br>
+
+   <input type="hidden" name="Gender" value="{{ gender_value }}">
+    <strong>Hourly Rate</strong> : 
+    <input type="number" class="form-control" name="Hourly Rate" placeholder="30-100" required min="30" max="100"><br>
+
+    <strong>Job Involvement</strong> : 
+    <input type="number" class="form-control" name="Job Involvement" placeholder="1-Low, 2-Medium, 3-High, 4-Very High" required min="1" max="4"><br>
+
+    <strong>Job Level</strong> : 
+    <input type="number" class="form-control" name="Job Level" placeholder="1-Low, 2-Medium, 3-High, 4-Very High" required min="1" max="5"><br>
+
+    <strong>Job Role</strong>:
+    <select name="Job Role" id="job_role" class="form-control" required>
+        <option value="" selected disabled>Select an option</option>
+        <option value="Sales Executive">Sales Executive</option>
+        <option value="Research Scientist">Research Scientist</option>
+        <option value="Laboratory Technician">Laboratory Technician</option>
+        <option value="Manufacturing Director">Manufacturing Director</option>
+        <option value="Healthcare Representative">Healthcare Representative</option>
+        <option value="Manager">Manager</option>
+        <option value="Sales Representative">Sales Representative</option>
+        <option value="Research Director">Research Director</option>
+        <option value="Human Resources">Human Resources</option>
+    </select>
+    <br><br>
+
+    <strong>Job Satisfaction</strong> : 
+    <input type="number" class="form-control" name="Job Satisfaction" placeholder="1-Low, 2-Medium, 3-High, 4-Very High" required min="1" max="4"><br>
+
+    <strong>Marital Status</strong> : 
+    <input type="radio" name="Marital Status" id="Married" value="Married">Married  
+    <input type="radio" name="Marital Status" id="Single" value="Single">Single  
+    <input type="radio" name="Marital Status" id="Divorced" value="Divorced">Divorced<br><br>
+
+    <strong>Monthly Income</strong> : 
+    <input type="number" class="form-control" name="Monthly Income" placeholder="1000-20000" required min="1000" max="20000"><br>
+
+    <strong>Number of Companies Worked in</strong> : 
+    <input type="number" class="form-control" name="Number of Companies Worked in" placeholder="0-9" required min="1" max="9"><br>
+
+    <strong>Over Time</strong> : 
+    <input type="radio" name="Over Time" id="Yes" value="Yes">&nbsp;Yes&nbsp;&nbsp;
+    <input type="radio" name="Over Time" id="No" value="No">&nbsp;No<br><br>
+
+    <strong>Performance Rating</strong> : 
+    <input type="number" class="form-control" name="Performance Rating" placeholder="1-Low, 2-Good, 3-Excellent, 4-Outstanding" required min="1" max="4"><br>
+
+    <strong>Relationship Satisfaction</strong> : 
+    <input type="number" class="form-control" name="Relationship Satisfaction" placeholder="1-Low, 2-Medium, 3-High, 4-Very High" required min="1" max="4"><br>
+
+    <strong>Stock Option Level</strong> : 
+    <input type="number" class="form-control" name="Stock Option Level" placeholder="0-3" required min="0" max="3"><br>
+
+    <strong>Total Working Years</strong> : 
+    <input type="number" class="form-control" name="Total Working Years" placeholder="0-40" required min="0" max="40"><br>
+
+    <strong>Training Times Last Year</strong> : 
+    <input type="number" class="form-control" name="Training Times Last Year" placeholder="0-6" required min="0" max="6"><br>
+
+    <strong>Work Life Balance</strong> : 
+    <input type="number" class="form-control" name="Work Life Balance" placeholder="1-Bad, 2-Good, 3-Better, 4-Best" required min="1" max="4"><br>
+
+    <strong>Years At Company</strong> : 
+    <input type="number" class="form-control" name="Years At Company" placeholder="0-40" required min="0" max="40"><br>
+
+    <strong>Years In Current Role</strong> : 
+    <input type="number" class="form-control" name="Years In Current Role" placeholder="0-18" required min="0" max="18"><br>
+
+    <strong>Years Since Last Promotion</strong> : 
+    <input type="number" class="form-control" name="Years Since Last Promotion" placeholder="0-15" required min="0" max="15"><br>
+
+    <strong>Years With Curr Manager</strong> : 
+    <input type="number" class="form-control" name="Years With Curr Manager" placeholder="0-17" required min="0" max="17"><br>
+
+    <br>
+    <button type="submit" class="btn btn-primary btn-block btn-large">Submit</button>
+</form>
+
+
+          </article><!-- End blog entry -->
+
+
+
+       <br/><br/><br/><br/><br/><br/><br/>
+
+        </div><!-- End blog entries list -->
+
+       
+
+      </div>
+
+    </div>
+  </section><!-- End Blog Section -->
+
+</main><!-- End #main -->
+
+<!-- ======= Footer ======= -->
+<footer id="footer">
+ 
+
+  <div class="container">
+    <div class="copyright">
+      &copy; Copyright <strong>BizPage</strong>. All Rights Reserved
+    </div>
+    <div class="credits">
+      <!--
+      All the links in the footer should remain intact.
+      You can delete the links only if you purchased the pro version.
+      Licensing information: https://bootstrapmade.com/license/
+      Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/buy/?theme=BizPage
+    -->
+      Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+    </div>
+  </div>
+</footer><!-- End Footer -->
+
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<!-- Uncomment below i you want to use a preloader -->
+<!-- <div id="preloader"></div> -->
+
+<!-- Vendor JS Files -->
+<script src="/static/assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="/static/assets/vendor/aos/aos.js"></script>
+<script src="/static/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/static/assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="/static/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="/static/assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="/static/assets/vendor/waypoints/noframework.waypoints.js"></script>
+<script src="/static/assets/vendor/php-email-form/validate.js"></script>
+
+<!-- Template Main JS File -->
+<script src="/static/assets/js/main.js"></script>
+
+</body>
+
+</html>
+    
+<!-- 
+
+     <h1>{{ prediction_text }}</h1>
+
+ </div> -->
+
